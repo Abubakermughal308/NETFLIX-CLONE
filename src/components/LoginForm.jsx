@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 import { checkValidateData } from "../utills/checkValidateData";
-import { Navigate, useNavigate } from "react-router-dom";
+import {useNavigate } from "react-router-dom";
 
 
 const LoginForm = () => {
