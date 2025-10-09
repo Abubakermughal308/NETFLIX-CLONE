@@ -10,7 +10,7 @@ import TvShows from "./components/TvShows"
 const appRouter = createBrowserRouter([
   {
     path:"/",
-    element:<Body/>
+    element:<Browse/>
   },
   {
     path:"/browse",

@@ -4,7 +4,7 @@ const MovieCard = ({poster_path})=>{
     
     return(
         <div >
-            <img className=" cursor-pointer w-24 md:w-36 md:h-48 rounded-sm" src={Card_Image + poster_path} alt="IMAGE" />
+            <img className=" cursor-pointer w-24 md:w-36 md:h-48 rounded-sm appear" src={Card_Image + poster_path} alt="IMAGE" />
         </div>
     )
 }

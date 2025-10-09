@@ -10,7 +10,7 @@ const Header = () => {
     const toggleGptPage = useSelector((store) => store?.searchGpt?.toggleValue);
 
   return (
-    <header className="flex justify-between w-full  md:z-50 md:relative   bg-gradient-to-b from-black px-1.5  ">
+    <header className="flex justify-between w-full  md:z-50    bg-gradient-to-b from-black px-1.5 sticky top-0 ">
       <div className="flex gap-x-6">
         <Link to={"/browse"}><img
           className="w-28 md:w-36 h-20 pl-3.5 "
